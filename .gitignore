@@ -1,0 +1,12 @@
+# Binaries
+manager
+worker
+cmd/manager/manager
+cmd/worker/worker
+
+# Mac System Files
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
