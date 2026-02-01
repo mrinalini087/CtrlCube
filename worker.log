@@ -1,0 +1,4 @@
+Starting CtrlCube Worker...
+Worker running on http://localhost:9000
+2026/02/01 16:03:27 listen tcp 127.0.0.1:9000: bind: address already in use
+exit status 1
